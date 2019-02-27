@@ -41,7 +41,7 @@ Testing Statuses:
  - **username**
  - **local_secret**
 
-## add_makerbot_account ![testing](https://img.shields.io/badge/testing-Not%20Status-red.svg)
+## add_makerbot_account ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
 (Enter Description Here)
 
 ### JSON
@@ -213,7 +213,7 @@ N/A
 ```
 
 ### Parameters
- - **service_path
+ - **service_path**
 
 ## set_static_ipv4 ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
 (Enter Description Here)
@@ -989,7 +989,7 @@ Requests the Home Machine Process execute
   "id": -1,
   "method": "home",
   "params": {
-    "axes": {}
+    "axes": {},
     "preheat": true
   }
 }
@@ -1689,7 +1689,7 @@ Requests basic introductory information
   "id": -1,
   "method": "handshake",
   "params": {
-    "username": null
+    "username": null,
     "host_version": null
   }
 }
@@ -1748,3 +1748,275 @@ N/A
 
 ### Parameters
  - **name**
+
+## request_camera_frame ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "request_camera_frame",
+  "params": null
+}
+```
+
+### Parameters
+N/A
+
+## request_camera_stream ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "request_camera_stream",
+  "params": null
+}
+```
+
+### Parameters
+N/A
+
+## set_analytics_enabled ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "set_analytics_enabled",
+  "params": {
+    "enabled": false
+  }
+}
+```
+
+### Parameters
+ - **enabled**
+
+## set_reflector_enabled ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "set_reflector_enabled",
+  "params": {
+    "enabled": false
+  }
+}
+```
+
+### Parameters
+ - **enabled**
+
+## set_thingiverse_credentials ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "set_thingiverse_credentials",
+  "params": {
+    "thingiverse_username": "",
+    "thingiverse_token": ""
+  }
+}
+```
+
+### Parameters
+ - **thingiverse_username**
+ - **thingiverse_token**
+
+## sync_account_to_bot ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "sync_account_to_bot",
+  "params": null
+}
+```
+
+### Parameters
+N/A
+
+## update_available_firmware ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "update_available_firmware",
+  "params": null
+}
+```
+
+### Parameters
+N/A
+
+## get_init ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "get_init",
+  "params": {
+    "file_path": "",
+    "file_id": ""
+  }
+}
+```
+
+### Parameters
+ - **file_path**
+ - **file_id**
+
+## put_init ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "put_init",
+  "params": {
+    "file_path": "",
+    "file_id": ""
+  }
+}
+```
+
+### Parameters
+ - **file_path**
+ - **file_id**
+
+## put_term ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "put_term",
+  "params": {
+    "file_id": "",
+    "length": -1,
+    "crc": 0
+  }
+}
+```
+
+### Parameters
+ - **file_id**
+ - **length**
+ - **crc**
+
+## get_unique_identifiers ![testing](https://img.shields.io/badge/testing-Not%20Found-inactive.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "get_unique_identifiers",
+  "params": null
+}
+```
+
+### Parameters
+N/A
+
+## get_spool_info ![testing](https://img.shields.io/badge/testing-Not%20Found-inactive.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "get_spool_info",
+  "params": {
+    "bay_index": -1
+  }
+}
+```
+
+### Parameters
+ - **bay_index**
+
+## get_tracked_stats ![testing](https://img.shields.io/badge/testing-Not%20Found-inactive.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "get_tracked_stats",
+  "params": null
+}
+```
+
+### Parameters
+N/A
+
+## put_raw ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "put_raw",
+  "params": {
+    "file_id": "",
+    "block": "",
+    "block_size": -1
+  }
+}
+```
+
+### Parameters
+ - **file_id**
+ - **block**
+ - **block_size**
+
+## reflector_auth ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
+(Enter Description Here)
+
+### JSON
+```json
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "method": "reflector_auth",
+  "params": {
+    "auth_info": {}
+  }
+}
+```
+
+### Parameters
+ - **auth_info**
