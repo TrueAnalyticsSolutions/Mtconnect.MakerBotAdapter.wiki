@@ -932,7 +932,7 @@ N/A
 N/A
 
 ## get_tool_usage_stats ![testing](https://img.shields.io/badge/testing-Needs%20Object%20Info-yellow.svg)
-(Enter Description Here)
+Gets lifetime statistics for the currently installed tool assembly.
 
 ### JSON
 ```json
