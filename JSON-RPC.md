@@ -1650,14 +1650,14 @@ N/A
 ### Sample Response
 ```json
 {
-	"jsonrpc": "2.0",
-	"result": {
-		"num_authorized": 2,
-		"lcd_username": null,
-		"reflector_enabled": true,
-		"analytics_enabled": true
-	},
-	"id": "4"
+  "jsonrpc": "2.0",
+  "result": {
+    "num_authorized": 2,
+    "lcd_username": null,
+    "reflector_enabled": true,
+    "analytics_enabled": true
+  },
+  "id": "4"
 }
 ```
 
