@@ -1632,7 +1632,7 @@ Easter Egg
 N/A
 
 ## get_cloud_services_info ![testing](https://img.shields.io/badge/testing-Needs%20Object%20Info-yellow.svg)
-(Enter Description Here)
+Gets flags and stats for cloud serivce integration.
 
 ### JSON
 ```json
@@ -1646,6 +1646,21 @@ N/A
 
 ### Parameters
 N/A
+
+### Sample Response
+```json
+{
+	"jsonrpc": "2.0",
+	"result": {
+		"num_authorized": 2,
+		"lcd_username": null,
+		"reflector_enabled": true,
+		"analytics_enabled": true
+	},
+	"id": "4"
+}
+```
+
 
 ## get_config ![testing](https://img.shields.io/badge/testing-Needs%20Object%20Info-yellow.svg)
 (Enter Description Here)
