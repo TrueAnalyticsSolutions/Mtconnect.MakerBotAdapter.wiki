@@ -1096,7 +1096,7 @@ Requests the Load Filament Machine Process be executed
  - **ignore_tool_errors**
 
 ## machine_query_command ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
-(Enter Description Here)
+Executes a queryable method on the machine.
 
 ### JSON
 ```json
@@ -1116,6 +1116,29 @@ Requests the Load Filament Machine Process be executed
  - **machine_func**
  - **params**
  - **ignore_tool_errors**
+
+### Available Commands
+ - `{machine_func: "toolhead_ok", params: {index: 0}}`
+ - `{machine_func: "get_tool_uid", params: {index: 0}}`
+ - `{machine_func: "get_tool_id", params: {index: 0}}`
+ - `{machine_func: "get_tool_usage_stats", params: {index: 0, timeout_s: 60}`
+ - `{machine_func: "get_cached_tool_usage_stats", params: {index: 0}}`
+ - `{machine_func: "is_tool_connected", params: {index: 0}}`
+ - `{machine_func: "endstop_triggered", params: {axis: "x"}}`
+ - `{machine_func: "any_heater_above_temp", params: {temperature_c: 215}}`
+ - `{machine_func: "is_initialized", params: {}}`
+ - `{machine_func: "get_temperature", params: {index: 0}}`
+ - `{machine_func: "get_temperature_settings", params: {}}`
+ - `{machine_func: "get_move_buffer_position", params: {}}`
+ - `{machine_func: "get_axes_position", params: {}}`
+ - `{machine_func: "get_filament_presence", params: {index: 0}}`
+ - `{machine_func: "get_toolhead_firmware_version", params: {index: 0}}`
+ - `{machine_func: "get_extrusion_distance_percent", params: {}}`
+ - `{machine_func: "get_heater_progress_percent", params: {}}`
+ - `{machine_func: "get_power_value", params: {rail: ?, value: ?}}`
+ - `{machine_func: "get_current_command_index", params: {}}`
+ - `{machine_func: "sync_state_confirmed", params: {index: 0}}`
+ - `{machine_func: "get_sync_state", params: {index: 0}}`
 
 ## machine_query_process ![testing](https://img.shields.io/badge/testing-Not%20Tested-red.svg)
 (Enter Description Here)
